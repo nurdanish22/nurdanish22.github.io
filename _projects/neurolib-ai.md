@@ -80,7 +80,7 @@ I tried hard to recruit dyslexic students, parents and teachers, but could not r
 
 The prototype is a single-page app in HTML, CSS and JavaScript. It is a vision of how the chatbot could look and behave, not a finished system.
 
-{% include figure.liquid loading="eager" path="assets/img/neurolib-ai/03-chat.png" class="img-fluid rounded z-depth-1" zoomable=true caption="A conversation with the chatbot." %}
+{% include figure.liquid loading="eager" path="assets/img/neurolib-ai/03-chat.png" width="50%" class="img-fluid rounded z-depth-1" zoomable=true caption="A conversation with the chatbot." %}
 
 {% include figure.liquid loading="eager" path="assets/img/neurolib-ai/04-voice-and-read-aloud.png" class="img-fluid rounded z-depth-1" zoomable=true caption="Voice input and read-aloud." %}
 
