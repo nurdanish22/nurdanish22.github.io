@@ -6,11 +6,11 @@ subtitle: Information Technology student · UI/UX and digital design
 
 profile:
   align: right
-  # image: prof_pic.jpg # add your photo to assets/img/ and uncomment this line
+  image: prof_pic.jpg
   image_circular: false
   more_info: >
     <p>Batu Caves, Selangor, Malaysia</p>
-    <p>B.IT (Digital Media Design), IIUM</p>
+    <p>Bachelor of Information Technology (Specialized in Digital Media Design), IIUM</p>
 
 selected_papers: false
 social: true
