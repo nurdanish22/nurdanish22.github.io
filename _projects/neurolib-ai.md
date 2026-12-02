@@ -82,7 +82,9 @@ Prior to the prototype validation, I was able to get in contact and gained meani
 
 The prototype is a single-page app in HTML, CSS and JavaScript. It is a vision of how the chatbot could look and behave, not a finished system.
 
+<div class="text-center">
 {% include figure.liquid loading="eager" path="assets/img/neurolib-ai/03-chat.png" width="50%" class="img-fluid rounded z-depth-1 mx-auto d-block" zoomable=true caption="A conversation with the chatbot." %}
+</div>
 
 {% include figure.liquid loading="eager" path="assets/img/neurolib-ai/04-voice-and-read-aloud.png" width="50%" class="img-fluid rounded z-depth-1 mx-auto d-block" zoomable=true caption="Voice input and read-aloud." %}
 
