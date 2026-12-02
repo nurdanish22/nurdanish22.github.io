@@ -6,25 +6,9 @@ importance: 1
 category: work
 ---
 
-<!--
-SCREENSHOT CHECKLIST (all optional until you add the images)
-Put the image files in assets/img/neurolib-ai/ and then, for each screenshot below, delete the
-two lines that say "comment" and "endcomment" around its figure so it shows on the page.
-  01-home.png                  hero image near the top
-  02-framework-diagram.png     concept framework diagram (if you have one)
-  03-chat.png                  a conversation with the chatbot
-  04-voice-and-read-aloud.png  voice input and text-to-speech
-  05-bookshelf-navigation.png  the bookshelf navigation screen
-  06-summarizer.png            the article summarizer
-  07-librarian-escalation.png  the "talk to a librarian" handoff
--->
-
 **Silver Medalist, myHCI-UX FUSION Student Design Challenge 2026** · Research project at KICT, IIUM · Jul 2025 to Oct 2026 · HTML, CSS, JavaScript
 
-
-SCREENSHOT 01: home screen of the prototype (hero image)
 {% include figure.liquid loading="eager" path="assets/img/neurolib-ai/01-home.png" class="img-fluid rounded z-depth-1" zoomable=true caption="The NeuroLib AI prototype home screen." %}
-
 
 ## Summary
 
@@ -47,14 +31,9 @@ Adult students with dyslexia also tend to hide it and avoid anything labelled "s
 - Interviews with specialists in dyslexia intervention, cognitive neuroscience, neurology and UI/UX, and with frontline librarians.
 - Thematic analysis of the interviews, which produced four themes.
 
-I tried hard to recruit dyslexic students, parents and teachers, but could not reach them. Registered dyslexic students at the university are few, and many adults conceal their difficulties. To compensate, I triangulated across the specialists and librarians who work with these students directly. I treat this as the main limitation of the study.
+I tried hard to recruit dyslexic students, parents and teachers, but could not reach them. Registered dyslexic students at the university are few, and many adults conceal their difficulties. To compensate, I triangulated across the specialists and librarians who work with these students directly. I treat this as the main limitation of the study. Prior to the prototype validation, I was able to get in contact and gained meaningful insights from 4 experts with backgrounds in neurology, dyslexia intervention, cognitive science, and UI UX design. In the final stages of the research, I was able to get expert validation feedback for this prototype from 2 previous experts as well as 6 librarians specialized in library science and library automation.
 
-<!-- TODO: add the exact number of specialists and librarians interviewed -->
-
-{% comment %}
-SCREENSHOT 02: concept framework diagram (if you made one)
 {% include figure.liquid loading="eager" path="assets/img/neurolib-ai/02-framework-diagram.png" class="img-fluid rounded z-depth-1" zoomable=true caption="Concept framework behind the four themes." %}
-{% endcomment %}
 
 ## What I found: four themes
 
@@ -82,8 +61,6 @@ SCREENSHOT 02: concept framework diagram (if you made one)
 >
 > Neurologist
 
-<!-- TODO: check each quote against the original transcript or recording before publishing -->
-
 ## From findings to features
 
 | What I heard | Theme | What the prototype does | Status |
@@ -103,30 +80,15 @@ SCREENSHOT 02: concept framework diagram (if you made one)
 
 The prototype is a single-page app in HTML, CSS and JavaScript. It is a vision of how the chatbot could look and behave, not a finished system.
 
-{% comment %}
-SCREENSHOT 03: a conversation with the chatbot
 {% include figure.liquid loading="eager" path="assets/img/neurolib-ai/03-chat.png" class="img-fluid rounded z-depth-1" zoomable=true caption="A conversation with the chatbot." %}
-{% endcomment %}
 
-{% comment %}
-SCREENSHOT 04: voice input and text-to-speech
 {% include figure.liquid loading="eager" path="assets/img/neurolib-ai/04-voice-and-read-aloud.png" class="img-fluid rounded z-depth-1" zoomable=true caption="Voice input and read-aloud." %}
-{% endcomment %}
 
-{% comment %}
-SCREENSHOT 05: bookshelf navigation screen
 {% include figure.liquid loading="eager" path="assets/img/neurolib-ai/05-bookshelf-navigation.png" class="img-fluid rounded z-depth-1" zoomable=true caption="Bookshelf navigation helps students find the right shelf." %}
-{% endcomment %}
 
-{% comment %}
-SCREENSHOT 06: article summarizer
 {% include figure.liquid loading="eager" path="assets/img/neurolib-ai/06-summarizer.png" class="img-fluid rounded z-depth-1" zoomable=true caption="The article summarizer." %}
-{% endcomment %}
 
-{% comment %}
-SCREENSHOT 07: handoff to a librarian
 {% include figure.liquid loading="eager" path="assets/img/neurolib-ai/07-librarian-escalation.png" class="img-fluid rounded z-depth-1" zoomable=true caption="Handing over to a librarian." %}
-{% endcomment %}
 
 ## Evaluation
 
@@ -136,8 +98,6 @@ Eight reviewers evaluated the working prototype: 2 specialists and 6 librarians.
 - Overall, 1 reviewer approved the prototype as it was, 3 approved it with minor revisions and 4 said major revisions were needed before further use.
 - Both specialists were fairly satisfied. They suggested more accessibility settings and some further interface polish.
 - Every minor and major revision request came from the librarians, and it was about the library side of the chatbot, not the interface.
-
-<!-- TODO: check the 84% wording against the spreadsheet -->
 
 ## What I learned
 
