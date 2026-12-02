@@ -64,7 +64,7 @@ cv:
       - title: Silver Medalist, myHCI-UX FUSION Student Design Challenge 2026
         authors:
           - Nurdanish Effendi
-        date: 2026
+        date: 2026-10
         awarder: myHCI-UX FUSION
         summary: Awarded for NeuroLib AI, an accessible library chatbot for dyslexic users.
       - title: Silver Award, Final Year Project
@@ -78,13 +78,13 @@ cv:
         summary: Gamified personal finance app built with Flutter, Dart, Riverpod and Hive, using a house-building metaphor and a hand-made retro pixel aesthetic.
         highlights:
           - Expenses, Savings and Neighborhood features, each with its own visual style.
-        start_date: 2026-06
+        start_date: 2025-11
         end_date: 2026-06
       - name: NeuroLib AI
         summary: Accessible library chatbot prototype for dyslexic users, built with HTML, CSS and JavaScript.
         highlights:
           - Text-to-speech, voice input, bookshelf navigation, article summarizer and librarian escalation.
-        start_date: 2026-10
+        start_date: 2025-07
         end_date: 2026-10
 
     Skills:

@@ -4,14 +4,14 @@
 
 title: blank # the website title (if blank, full name will be used instead)
 first_name: Nurdanish
-middle_name: Trigger
+middle_name: '"Trigger"'
 last_name: Effendi
 contact_note: >
   The best way to reach me is by email.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Portfolio of Nurdanish Effendi, an Information Technology student working in UI/UX and digital design.
 footer_text: >
-  Built with <a href=\"https://jekyllrb.com/\" target=\"_blank\">Jekyll</a> and the <a href=\"https://github.com/alshedivat/al-folio\">al-folio</a> theme. Hosted on <a href=\"https://pages.github.com/\" target=\"_blank\">GitHub Pages</a>.
+  Built with <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> and the <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme. Hosted on <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
 keywords: UI/UX design, digital design, accessibility, portfolio # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 🎨 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
