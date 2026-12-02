@@ -31,7 +31,9 @@ Adult students with dyslexia also tend to hide it and avoid anything labelled "s
 - Interviews with specialists in dyslexia intervention, cognitive neuroscience, neurology and UI/UX, and with frontline librarians.
 - Thematic analysis of the interviews, which produced four themes.
 
-I tried hard to recruit dyslexic students, parents and teachers, but could not reach them. Registered dyslexic students at the university are few, and many adults conceal their difficulties. To compensate, I triangulated across the specialists and librarians who work with these students directly. I treat this as the main limitation of the study. Prior to the prototype validation, I was able to get in contact and gained meaningful insights from 4 experts with backgrounds in neurology, dyslexia intervention, cognitive science, and UI UX design. In the final stages of the research, I was able to get expert validation feedback for this prototype from 2 previous experts as well as 6 librarians specialized in library science and library automation.
+I tried hard to recruit dyslexic students, parents and teachers, but could not reach them. Registered dyslexic students at the university are few, and many adults conceal their difficulties. To compensate, I triangulated across the specialists and librarians who work with these students directly. I treat this as the main limitation of the study. 
+
+Prior to the prototype validation, I was able to get in contact and gained meaningful insights from 4 experts with backgrounds in neurology, dyslexia intervention, cognitive science, and UI UX design. In the final stages of the research, I was able to get expert validation feedback for this prototype from 2 previous experts as well as 6 librarians specialized in library science and library automation.
 
 {% include figure.liquid loading="eager" path="assets/img/neurolib-ai/02-framework-diagram.png" class="img-fluid rounded z-depth-1" zoomable=true caption="Concept framework behind the four themes." %}
 
@@ -80,15 +82,15 @@ I tried hard to recruit dyslexic students, parents and teachers, but could not r
 
 The prototype is a single-page app in HTML, CSS and JavaScript. It is a vision of how the chatbot could look and behave, not a finished system.
 
-{% include figure.liquid loading="eager" path="assets/img/neurolib-ai/03-chat.png" width="50%" class="img-fluid rounded z-depth-1" zoomable=true caption="A conversation with the chatbot." %}
+{% include figure.liquid loading="eager" path="assets/img/neurolib-ai/03-chat.png" width="50%" class="img-fluid rounded z-depth-1 mx-auto d-block" zoomable=true caption="A conversation with the chatbot." %}
 
-{% include figure.liquid loading="eager" path="assets/img/neurolib-ai/04-voice-and-read-aloud.png" class="img-fluid rounded z-depth-1" zoomable=true caption="Voice input and read-aloud." %}
+{% include figure.liquid loading="eager" path="assets/img/neurolib-ai/04-voice-and-read-aloud.png" width="50%" class="img-fluid rounded z-depth-1 mx-auto d-block" zoomable=true caption="Voice input and read-aloud." %}
 
-{% include figure.liquid loading="eager" path="assets/img/neurolib-ai/05-bookshelf-navigation.png" class="img-fluid rounded z-depth-1" zoomable=true caption="Bookshelf navigation helps students find the right shelf." %}
+{% include figure.liquid loading="eager" path="assets/img/neurolib-ai/05-bookshelf-navigation.png" width="50%" class="img-fluid rounded z-depth-1 mx-auto d-block" zoomable=true caption="Bookshelf navigation helps students find the right shelf." %}
 
-{% include figure.liquid loading="eager" path="assets/img/neurolib-ai/06-summarizer.png" class="img-fluid rounded z-depth-1" zoomable=true caption="The article summarizer." %}
+{% include figure.liquid loading="eager" path="assets/img/neurolib-ai/06-summarizer.png" width="50%" class="img-fluid rounded z-depth-1 mx-auto d-block" zoomable=true caption="The article summarizer." %}
 
-{% include figure.liquid loading="eager" path="assets/img/neurolib-ai/07-librarian-escalation.png" class="img-fluid rounded z-depth-1" zoomable=true caption="Handing over to a librarian." %}
+{% include figure.liquid loading="eager" path="assets/img/neurolib-ai/07-librarian-escalation.png" width="50%" class="img-fluid rounded z-depth-1 mx-auto d-block" zoomable=true caption="Handing over to a librarian." %}
 
 ## Evaluation
 
