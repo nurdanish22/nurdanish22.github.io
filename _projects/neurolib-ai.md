@@ -21,10 +21,10 @@ two lines that say "comment" and "endcomment" around its figure so it shows on t
 
 **Silver Medalist, myHCI-UX FUSION Student Design Challenge 2026** · Research project at KICT, IIUM · Jul 2025 to Oct 2026 · HTML, CSS, JavaScript
 
-{% comment %}
+
 SCREENSHOT 01: home screen of the prototype (hero image)
 {% include figure.liquid loading="eager" path="assets/img/neurolib-ai/01-home.png" class="img-fluid rounded z-depth-1" zoomable=true caption="The NeuroLib AI prototype home screen." %}
-{% endcomment %}
+
 
 ## Summary
 
