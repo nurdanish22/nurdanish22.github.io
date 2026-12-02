@@ -2,33 +2,28 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: Information Technology student · UI/UX and digital design
 
 profile:
   align: right
-  image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
+  # image: prof_pic.jpg # add your photo to assets/img/ and uncomment this line
+  image_circular: false
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+    <p>Batu Caves, Selangor, Malaysia</p>
+    <p>B.IT (Digital Media Design), IIUM</p>
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+selected_papers: false
+social: true
 
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  enabled: false
 
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I'm an Information Technology student at the International Islamic University Malaysia, specializing in Digital Media Design. I design and prototype accessible interfaces, from user research through to working prototypes, and I'm looking for a UI/UX or digital design internship.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+My recent work includes [NeuroLib AI](/projects/neurolib-ai/), an accessible library chatbot for dyslexic users that won a silver medal at the myHCI-UX FUSION Student Design Challenge 2026, and [BitBudget](/projects/bitbudget/), a gamified budgeting app that earned a Silver Award as my Final Year Project. Alongside my studies I design posters and I'm building [The Other Piece](/projects/the-other-piece/), a PS2-style psychological horror game.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+I speak Malay, English and Korean, and I studied in Seoul, South Korea before returning to Malaysia for my degree.
