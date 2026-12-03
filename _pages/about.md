@@ -6,7 +6,7 @@ subtitle: Information Technology student · UI/UX and digital design
 
 profile:
   align: right
-  image: prof_pic.png
+  image: prof_pic_color.png
   image_circular: false
   more_info: >
     <p>Batu Caves, Selangor, Malaysia</p>
